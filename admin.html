@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Trị Viên | LUX.</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .admin-layout { display: flex; gap: 40px; margin-top: 40px; }
+        .admin-sidebar { width: 300px; background: var(--bg-card); padding: 30px; border: 1px solid var(--border-color); height: fit-content; }
+        .admin-main { flex: 1; }
+        .admin-table img { width: 50px; height: 50px; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <header class="header"><div class="container header__content">
+        <a href="index.html" class="logo">LUX. ADMIN</a>
+        <ul class="header__nav">
+            <li><a href="index.html">Về Trang Chủ</a></li>
+            <li><a href="shop.html">Xem Cửa Hàng</a></li>
+        </ul>
+        <div class="header__icons">
+            <span id="theme-toggle"><i class="fa-solid fa-sun"></i></span>
+            <button class="btn" style="padding: 8px 15px; font-size: 10px;" onclick="window.location.href='login.html'">Đăng Xuất</button>
+        </div>
+    </div></header>
+
+    <main class="container admin-layout">
+        <aside class="admin-sidebar">
+            <h3 style="color: var(--gold); margin-bottom: 20px;">Thêm Sản Phẩm Mới</h3>
+            <form id="add-product-form">
+                <input type="text" id="p-name" class="input" placeholder="Tên sản phẩm" required>
+                <input type="text" id="p-brand" class="input" placeholder="Thương hiệu (VD: Dior)" required>
+                
+                <select id="p-cat" class="input" required style="color: var(--text-muted); cursor: pointer;">
+                    <option value="" disabled selected>Chọn Nhóm Hương</option>
+                    <option value="Gỗ">Hương Gỗ</option>
+                    <option value="Tươi mát">Tươi Mát</option>
+                    <option value="Nam tính">Nam tính</option>
+                </select>
+
+                <input type="number" id="p-price" class="input" placeholder="Giá tiền (VNĐ)" required>
+                <input type="text" id="p-img" class="input" placeholder="Tên file ảnh (VD: images/sp17.jpg)" required>
+                
+                <button type="submit" class="btn" style="margin-top: 10px;">Thêm Sản Phẩm</button>
+            </form>
+        </aside>
+
+        <section class="admin-main">
+            <h2 style="margin-bottom: 20px;">Kho Hàng</h2>
+            <div style="background: var(--bg-card); padding: 20px; border: 1px solid var(--border-color); overflow-x: auto;">
+                <table class="table admin-table">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Ảnh</th>
+                            <th style="text-align: left;">Tên Sản Phẩm</th>
+                            <th>Thương Hiệu</th>
+                            <th>Giá Bán</th>
+                            <th>Hành Động</th>
+                        </tr>
+                    </thead>
+                    <tbody id="admin-product-list">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

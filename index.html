@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Chủ | LUX PERFUME</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header"><div class="container header__content">
+        <a href="index.html" class="logo">LUX.</a>
+        <ul class="header__nav">
+            <li><a href="index.html">Trang Chủ</a></li>
+            <li><a href="shop.html">Bộ Sưu Tập</a></li>
+        </ul>
+        <div class="header__icons">
+            <span id="theme-toggle"><i class="fa-solid fa-sun"></i></span>
+            <a href="login.html"><i class="fa-regular fa-user"></i></a>
+            <div class="cart-icon" onclick="window.location.href='cart.html'">
+                <i class="fa-solid fa-bag-shopping"></i><span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </div></header>
+
+    <main>
+        <section class="hero"><div class="container">
+            <p style="color:var(--gold); letter-spacing: 5px; margin-bottom: 15px; text-transform: uppercase; font-size: 14px; font-weight:600;">Bộ Sưu Tập 2026</p>
+            <h1>Tinh Hoa<br>Phái Mạnh</h1>
+            <p>Khẳng định vị thế và đẳng cấp cá nhân qua những nốt hương độc bản được tinh tuyển từ các nhà pha chế hàng đầu thế giới.</p>
+            <button class="btn" onclick="window.location.href='shop.html'">Khám Phá Ngay</button>
+        </div></section>
+
+        <section class="container">
+            <div class="services-grid">
+                <div class="service-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <h3>Giao Hàng Hỏa Tốc</h3>
+                    <p>Miễn phí vận chuyển toàn quốc cho mọi đơn hàng từ 2 triệu VNĐ.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fa-solid fa-medal"></i>
+                    <h3>Chính Hãng 100%</h3>
+                    <p>Cam kết hoàn tiền 200% nếu phát hiện hàng giả, hàng kém chất lượng.</p>
+                </div>
+                <div class="service-item">
+                    <i class="fa-solid fa-gift"></i>
+                    <h3>Đóng Gói Quà Tặng</h3>
+                    <p>Hỗ trợ gói quà sang trọng kèm thiệp viết tay cho những dịp đặc biệt.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container">
+            <div class="section-title">
+                <p>Top Bán Chạy</p>
+                <h2>Tuyệt Tác Hương Thơm</h2>
+            </div>
+            <div class="grid" id="featured-grid">
+                </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <button class="btn" onclick="window.location.href='shop.html'">Xem Toàn Bộ Sưu Tập</button>
+            </div>
+        </section>
+
+        <section class="container about-section">
+            <div class="about-img"></div>
+            <div class="about-content">
+                <h4 style="color: var(--text-muted); font-size: 14px; letter-spacing: 3px; margin-bottom: 10px;">VỀ CHÚNG TÔI</h4>
+                <h2>Hành Trình Kiến Tạo <br> Dấu Ấn Tiên Phong</h2>
+                <p>Được thành lập với sứ mệnh mang đến những trải nghiệm hương thơm đỉnh cao, LUX PERFUME tự hào là điểm đến của những quý ông am hiểu và yêu thích sự tinh tế.</p>
+                <p>Mỗi chai nước hoa tại cửa hàng đều được chúng tôi kiểm định nghiêm ngặt, đảm bảo lưu giữ trọn vẹn tinh hoa từ những giọt hương đầu tiên cho đến nốt trầm cuối cùng.</p>
+                <button class="btn" style="width: auto;">Đọc Thêm</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer"><div class="container"><div class="footer-grid"><div><a href="index.html" class="logo" style="font-size: 32px;">LUX.</a><p style="margin-top: 25px;">Hẻm 445/20 Vĩnh Viễn,<br>Quận 10, TP. Hồ Chí Minh</p><p>Hotline: 0909 123 456</p></div><div><h3>Danh Mục</h3><ul><li><a href="shop.html">Nước hoa Dior</a></li><li><a href="shop.html">Nước hoa Chanel</a></li><li><a href="shop.html">Nước hoa Tom Ford</a></li></ul></div><div><h3>Hỗ Trợ</h3><ul><li><a href="#">Vận chuyển & Giao nhận</a></li><li><a href="#">Đổi trả & Hoàn tiền</a></li><li><a href="#">Chính sách bảo hành</a></li></ul></div><div><h3>Bản Tin</h3><p>Đăng ký để nhận thông tin về các bộ sưu tập giới hạn mới nhất.</p><input type="email" class="input" placeholder="Email của bạn..." style="margin-bottom: 10px;"><button class="btn">Đăng Ký</button></div></div><p style="text-align: center; border-top: 1px solid var(--border-color); padding-top: 20px; color: var(--text-muted);">© 2026 LUX PERFUME.</p></div></footer>
+
+    <script src="js/main.js"></script><script src="js/products.js"></script><script src="js/cart.js"></script>
+</body>
+</html>
